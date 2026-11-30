@@ -1,0 +1,11 @@
+{
+  "name": "milkfrog-cursor-artwork-tools",
+  "version": "1.4.0",
+  "private": true,
+  "scripts": {
+    "cursors": "node build-cursors.cjs"
+  },
+  "dependencies": {
+    "sharp": "0.35.5"
+  }
+}
